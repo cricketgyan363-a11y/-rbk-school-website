@@ -84,4 +84,27 @@ function demoLogin(){document.getElementById("loginMsg").textContent="यह क
 function resetDemo(){if(confirm("इस device पर सेव किए गए demo notices, holidays और birthdays reset करें?")){localStorage.removeItem("rbk_notices");localStorage.removeItem("rbk_holidays");localStorage.removeItem("rbk_birthdays");location.reload()}}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 renderStudents();renderHolidays();renderBirthdays();renderNotices();
-</script></body></html>
+</script></body><script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyCtSH4X6h4JWUVOiFA5YPLrdtW05wLt0j0",
+    authDomain: "rbk-school-portal.firebaseapp.com",
+    projectId: "rbk-school-portal",
+    storageBucket: "rbk-school-portal.firebasestorage.app",
+    messagingSenderId: "439324013374",
+    appId: "1:439324013374:web:bf2b13e867da73b8e4f26f",
+    measurementId: "G-H4EJ4Z9KE3"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+</html>
