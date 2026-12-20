@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>School Admin Panel</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f1f5f9;
+ color:#172554;
+}
+header{
+ background:#142b50;
+ color:white;
+ padding:22px;
+ text-align:center;
+}
+main{
+ max-width:850px;
+ margin:30px auto;
+ padding:20px;
+}
+.card{
+ background:white;
+ padding:22px;
+ margin-bottom:18px;
+ border-radius:14px;
+ box-shadow:0 3px 12px #0001;
+}
+input,textarea,button{
+ width:100%;
+ padding:13px;
+ margin-top:10px;
+ border-radius:8px;
+ border:1px solid #ccd5e1;
+ font-size:16px;
+}
+button{
+ background:#174a83;
+ color:white;
+ border:0;
+ cursor:pointer;
+}
+.note{color:#64748b;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>School Admin Panel</h1>
+<p>School Management Dashboard</p>
+</header>
+<main>
+<div class="card">
+<h2>Welcome, Administrator</h2>
+<p>यह Admin Panel का शुरुआती Demo है।</p>
+</div>
+<div class="card">
+<h2>School Information</h2>
+<input placeholder="School Name">
+<textarea placeholder="School Address"></textarea>
+<button type="button" onclick="alert('अभी Database Connect करना बाकी है।')">Save School Details</button>
+</div>
+<div class="card">
+<h2>Notice Board</h2>
+<input placeholder="Notice Title">
+<textarea placeholder="Notice Details"></textarea>
+<button type="button" onclick="alert('अभी Database Connect करना बाकी है।')">Publish Notice</button>
+</div>
+<p class="note">Demo version — वास्तविक जानकारी जोड़ने से पहले स्कूल की अनुमति आवश्यक है।</p>
+</main>
+</body>
+</html>
